@@ -22,10 +22,10 @@
   "bugs": "https://github.com/nickm980/smallville/issues",
   "homepage": "https://nickm980.github.io/your-package",
   "devDependencies": {
-    "@types/jest": "^29.5.1",
+    "@types/jest": "^30.0.0",
     "babel-loader": "^9.1.2",
     "esm": "^3.2.25",
-    "jest": "^29.5.0",
+    "jest": "^30.5.2",
     "webpack": "^5.82.1",
     "webpack-cli": "^5.1.1"
   },
